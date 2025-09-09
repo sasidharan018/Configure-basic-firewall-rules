@@ -41,9 +41,6 @@ To configure firewall rules on both **Windows 11** and **Kali Linux (UFW)** to b
    - Located `Block Telnet Port 23` in Inbound Rules  
    - Right-clicked > **Delete**
 
-6. **Screenshots**  
-   - See `/screenshots/windows_firewall/` for GUI steps and test result.
-
 
 ##  Task 2: Linux UFW Configuration (Kali Linux)
 
@@ -72,6 +69,8 @@ To configure firewall rules on both **Windows 11** and **Kali Linux (UFW)** to b
 7. **Remove Block Rule**
    ```bash
    sudo ufw delete deny 23/tcp
+
+See screenshots for GUI steps / commands and test result.
    
 ## Summary: How Firewalls Filter Traffic
 Firewalls act as gatekeepers by:
